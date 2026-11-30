@@ -1,4 +1,5 @@
 import json
+import time
 from datetime import datetime, timezone, timedelta
 import yfinance as yf
 
@@ -13,21 +14,39 @@ SYMBOLS = [
     ("美股與恐慌指數", "那斯達克", "^IXIC"),
     ("美股與恐慌指數", "費城半導體", "^SOX"),
     ("美股與恐慌指數", "VIX 恐慌指數", "^VIX"),
-    ("台積電 ADR", "台積電 ADR (TSM)", "TSM"),
+    ("半導體與科技個股", "台積電 ADR (TSM)", "TSM"),
+    ("半導體與科技個股", "輝達 NVIDIA", "NVDA"),
+    ("半導體與科技個股", "美光 Micron", "MU"),
+    ("半導體與科技個股", "SpaceX", "SPCX"),
     ("匯率", "美元/台幣", "TWD=X"),
     ("匯率", "美元/日圓", "JPY=X"),
     ("匯率", "美元/韓元", "KRW=X"),
 ]
+
+
+def get_history(symbol):
+    """最多重試 3 次；失敗時換較長的資料區間再試。"""
+    last_error = None
+    for attempt, period in enumerate(["7d", "1mo", "1mo"], start=1):
+        try:
+            hist = yf.Ticker(symbol).history(period=period)
+            hist = hist.dropna(subset=["Close"])
+            if len(hist) >= 2:
+                return hist
+            last_error = ValueError("資料筆數不足")
+        except Exception as e:
+            last_error = e
+        if attempt < 3:
+            time.sleep(3)
+    raise last_error
+
 
 results = []
 failed = []
 
 for group, name, symbol in SYMBOLS:
     try:
-        hist = yf.Ticker(symbol).history(period="7d")
-        hist = hist.dropna(subset=["Close"])
-        if len(hist) < 2:
-            raise ValueError("資料筆數不足")
+        hist = get_history(symbol)
 
         last = hist.iloc[-1]
         prev = hist.iloc[-2]
