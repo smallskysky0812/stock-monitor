@@ -3,43 +3,91 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>日韓股市 → 台股參考</title>
+  <title>日韓美股市 → 台股參考</title>
   <style>
-    body { font-family: sans-serif; background: #10131b; color: #fff; padding: 20px; }
-    table { border-collapse: collapse; width: 100%; }
-    th, td { border: 1px solid #444; padding: 10px; text-align: left; }
+    body { font-family: sans-serif; background: #10131b; color: #fff; padding: 20px; max-width: 1000px; margin: 0 auto; }
+    h2 { margin-top: 28px; font-size: 18px; }
+    .wrap { overflow-x: auto; }
+    table { border-collapse: collapse; width: 100%; min-width: 640px; }
+    th, td { border: 1px solid #444; padding: 8px 10px; text-align: right; white-space: nowrap; }
+    th:first-child, td:first-child { text-align: left; }
+    th { background: #1b2030; }
     .up { color: #f87171; }
     .down { color: #4ade80; }
     .note { color: #9ca3af; font-size: 14px; }
+    .warn { color: #fbbf24; font-size: 14px; }
   </style>
 </head>
 <body>
-  <h1>日韓股市 → 台股參考</h1>
+  <h1>日韓美股市 → 台股參考</h1>
   <p class="note" id="updated">載入中…</p>
-  <table>
-    <thead>
-      <tr><th>指數</th><th>收盤價</th><th>漲跌幅</th><th>資料日期</th></tr>
-    </thead>
-    <tbody id="rows"></tbody>
-  </table>
-  <p class="note">※ 資料來自 Yahoo Finance，可能有延遲，僅供參考，不構成投資建議</p>
+  <p class="warn" id="failed"></p>
+  <div id="content"></div>
+  <p class="note">※ 資料來自 Yahoo Finance，可能有延遲；匯率為「1 美元兌換多少」，數字上升代表美元升值。僅供參考，不構成投資建議。</p>
 
   <script>
-    fetch("data.json")
+    function fmt(n, max) {
+      if (n === null || n === undefined) return "—";
+      return Number(n).toLocaleString("en-US", { maximumFractionDigits: max === undefined ? 4 : max });
+    }
+    function fmtVol(v) {
+      if (!v) return "—";
+      if (v >= 1e8) return (v / 1e8).toFixed(2) + " 億";
+      if (v >= 1e4) return Math.round(v / 1e4).toLocaleString("en-US") + " 萬";
+      return v.toLocaleString("en-US");
+    }
+
+    fetch("data.json?t=" + Date.now())
       .then(res => res.json())
       .then(json => {
         document.getElementById("updated").textContent = "最後更新：" + json.updated;
-        const rows = document.getElementById("rows");
+
+        if (json.failed && json.failed.length) {
+          document.getElementById("failed").textContent =
+            "以下項目這次沒抓到：" + json.failed.map(f => f.name).join("、");
+        }
+
+        const groups = [];
         json.data.forEach(item => {
-          const cls = item.change_pct > 0 ? "up" : item.change_pct < 0 ? "down" : "";
-          const sign = item.change_pct > 0 ? "+" : "";
-          const tr = document.createElement("tr");
-          tr.innerHTML =
-            "<td>" + item.name + "</td>" +
-            "<td>" + item.price.toLocaleString() + "</td>" +
-            '<td class="' + cls + '">' + sign + item.change_pct.toFixed(2) + "%</td>" +
-            "<td>" + item.date + "</td>";
-          rows.appendChild(tr);
+          let g = groups.find(x => x.name === item.group);
+          if (!g) { g = { name: item.group, items: [] }; groups.push(g); }
+          g.items.push(item);
+        });
+
+        const content = document.getElementById("content");
+        groups.forEach(g => {
+          const h2 = document.createElement("h2");
+          h2.textContent = g.name;
+          content.appendChild(h2);
+
+          const wrap = document.createElement("div");
+          wrap.className = "wrap";
+          const table = document.createElement("table");
+          table.innerHTML =
+            "<thead><tr><th>名稱</th><th>收盤價</th><th>漲跌幅</th><th>開盤</th>" +
+            "<th>最高</th><th>最低</th><th>振幅</th><th>成交量</th><th>資料日期</th></tr></thead>";
+          const tbody = document.createElement("tbody");
+
+          g.items.forEach(item => {
+            const cls = item.change_pct > 0 ? "up" : item.change_pct < 0 ? "down" : "";
+            const sign = item.change_pct > 0 ? "+" : "";
+            const tr = document.createElement("tr");
+            tr.innerHTML =
+              "<td>" + item.name + "</td>" +
+              "<td>" + fmt(item.price) + "</td>" +
+              '<td class="' + cls + '">' + sign + item.change_pct.toFixed(2) + "%</td>" +
+              "<td>" + fmt(item.open) + "</td>" +
+              "<td>" + fmt(item.high) + "</td>" +
+              "<td>" + fmt(item.low) + "</td>" +
+              "<td>" + item.amplitude_pct.toFixed(2) + "%</td>" +
+              "<td>" + fmtVol(item.volume) + "</td>" +
+              "<td>" + item.date + "</td>";
+            tbody.appendChild(tr);
+          });
+
+          table.appendChild(tbody);
+          wrap.appendChild(table);
+          content.appendChild(wrap);
         });
       })
       .catch(() => {
