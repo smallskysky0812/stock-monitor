@@ -24,14 +24,14 @@ SYMBOLS = [
 ]
 
 
-def get_history(symbol):
+def get_history(symbol, periods=("7d", "1mo", "1mo"), min_rows=2):
     """最多重試 3 次；失敗時換較長的資料區間再試。"""
     last_error = None
-    for attempt, period in enumerate(["7d", "1mo", "1mo"], start=1):
+    for attempt, period in enumerate(periods, start=1):
         try:
             hist = yf.Ticker(symbol).history(period=period)
             hist = hist.dropna(subset=["Close"])
-            if len(hist) >= 2:
+            if len(hist) >= min_rows:
                 return hist
             last_error = ValueError("資料筆數不足")
         except Exception as e:
@@ -78,10 +78,43 @@ for group, name, symbol in SYMBOLS:
         failed.append({"name": name, "symbol": symbol, "error": str(e)})
         print(f"{name} 抓取失敗：{e}")
 
+
+# 台股加權指數的月線、年線
+ma_info = None
+try:
+    tw_hist = get_history("^TWII", periods=("2y", "2y", "2y"), min_rows=250)
+    closes = tw_hist["Close"]
+    price = float(closes.iloc[-1])
+    lines = []
+    for label, days in (("月線（20 日）", 20), ("年線（240 日）", 240)):
+        value = float(closes.tail(days).mean())
+        dist = (price - value) / value * 100
+        if abs(dist) <= 1:
+            status = "貼近均線（±1%），留意守得住或跌破"
+        elif dist > 0:
+            status = "站在均線之上，可視為下方支撐參考"
+        else:
+            status = "跌破均線，轉為上方壓力參考"
+        lines.append({
+            "name": label,
+            "value": round(value, 2),
+            "distance_pct": round(dist, 2),
+            "status": status,
+        })
+        print(f"{label}  {value:,.2f}  現價距離 {dist:+.2f}%")
+    ma_info = {
+        "price": round(price, 2),
+        "date": str(tw_hist.index[-1].date()),
+        "lines": lines,
+    }
+except Exception as e:
+    print(f"均線計算失敗：{e}")
+
 output = {
     "updated": datetime.now(TW).strftime("%Y-%m-%d %H:%M") + "（台灣時間）",
     "data": results,
     "failed": failed,
+    "ma": ma_info,
 }
 
 with open("data.json", "w", encoding="utf-8") as f:

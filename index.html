@@ -89,6 +89,31 @@
           wrap.appendChild(table);
           content.appendChild(wrap);
         });
+
+        if (json.ma) {
+          const m = json.ma;
+          const h2 = document.createElement("h2");
+          h2.textContent = "台股均線（支撐／壓力參考）";
+          content.appendChild(h2);
+          const wrap = document.createElement("div");
+          wrap.className = "wrap";
+          const table = document.createElement("table");
+          let html = "<thead><tr><th>均線</th><th>數值</th><th>現價距離</th><th>狀態</th></tr></thead><tbody>";
+          m.lines.forEach(l => {
+            const cls = l.distance_pct > 0 ? "up" : l.distance_pct < 0 ? "down" : "";
+            const sign = l.distance_pct > 0 ? "+" : "";
+            html += "<tr><td>" + l.name + "</td><td>" + fmt(l.value, 2) + "</td>" +
+              '<td class="' + cls + '">' + sign + l.distance_pct.toFixed(2) + "%</td>" +
+              "<td>" + l.status + "</td></tr>";
+          });
+          table.innerHTML = html + "</tbody>";
+          wrap.appendChild(table);
+          content.appendChild(wrap);
+          const p = document.createElement("p");
+          p.className = "note";
+          p.textContent = "加權指數 " + fmt(m.price, 2) + "（" + m.date + "）。均線由過去收盤價算出，只是參考位置，不保證會支撐或壓制。";
+          content.appendChild(p);
+        }
       })
       .catch(() => {
         document.getElementById("updated").textContent = "讀取 data.json 失敗";
