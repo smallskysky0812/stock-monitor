@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 05:21（台灣時間）",
+  "updated": "2026-12-04 07:05（台灣時間）",
   "data": [
     {
       "group": "亞洲市場",
@@ -50,7 +50,7 @@
       "high": 7421.78,
       "low": 7345.47,
       "amplitude_pct": 1.03,
-      "volume": 3057772000,
+      "volume": 3076759000,
       "date": "2026-12-03"
     },
     {
@@ -63,7 +63,7 @@
       "high": 24865.43,
       "low": 24506.62,
       "amplitude_pct": 1.45,
-      "volume": 9740499000,
+      "volume": 9976972000,
       "date": "2026-12-03"
     },
     {
@@ -83,8 +83,8 @@
       "group": "美股與恐慌指數",
       "name": "VIX 恐慌指數",
       "symbol": "^VIX",
-      "price": 18.4,
-      "change_pct": 0.11,
+      "price": 18.46,
+      "change_pct": 0.44,
       "open": 18.61,
       "high": 21.87,
       "low": 18.06,
@@ -102,7 +102,7 @@
       "high": 381.86,
       "low": 372.13,
       "amplitude_pct": 2.62,
-      "volume": 9517244,
+      "volume": 9544667,
       "date": "2026-12-03"
     },
     {
@@ -111,11 +111,11 @@
       "symbol": "NVDA",
       "price": 150.57,
       "change_pct": -0.76,
-      "open": 146.17,
+      "open": 146.12,
       "high": 152.33,
       "low": 146.1,
       "amplitude_pct": 4.11,
-      "volume": 260536421,
+      "volume": 262985282,
       "date": "2026-12-03"
     },
     {
@@ -124,11 +124,11 @@
       "symbol": "MU",
       "price": 761.1,
       "change_pct": 5.78,
-      "open": 738.47,
+      "open": 738.29,
       "high": 774.8,
       "low": 736.01,
       "amplitude_pct": 5.39,
-      "volume": 33971641,
+      "volume": 34335031,
       "date": "2026-12-03"
     },
     {
@@ -137,23 +137,23 @@
       "symbol": "SPCX",
       "price": 138.74,
       "change_pct": -0.81,
-      "open": 138.4,
+      "open": 138.46,
       "high": 140.75,
       "low": 137.71,
       "amplitude_pct": 2.17,
-      "volume": 67283166,
+      "volume": 67577413,
       "date": "2026-12-03"
     },
     {
       "group": "匯率",
       "name": "美元/台幣",
       "symbol": "TWD=X",
-      "price": 32.91,
-      "change_pct": 0.03,
-      "open": 32.966,
-      "high": 33.002,
-      "low": 32.908,
-      "amplitude_pct": 0.29,
+      "price": 32.917,
+      "change_pct": 0.05,
+      "open": 32.917,
+      "high": 32.917,
+      "low": 32.917,
+      "amplitude_pct": 0.0,
       "volume": null,
       "date": "2026-12-03"
     },
@@ -161,12 +161,12 @@
       "group": "匯率",
       "name": "美元/日圓",
       "symbol": "JPY=X",
-      "price": 160.853,
-      "change_pct": 0.09,
-      "open": 160.76,
-      "high": 161.045,
-      "low": 160.18,
-      "amplitude_pct": 0.54,
+      "price": 160.915,
+      "change_pct": 0.13,
+      "open": 160.851,
+      "high": 160.93,
+      "low": 160.823,
+      "amplitude_pct": 0.07,
       "volume": null,
       "date": "2026-12-03"
     },
@@ -174,12 +174,12 @@
       "group": "匯率",
       "name": "美元/韓元",
       "symbol": "KRW=X",
-      "price": 1318.48,
-      "change_pct": -0.68,
-      "open": 1326.22,
-      "high": 1327.4,
-      "low": 1317.34,
-      "amplitude_pct": 0.76,
+      "price": 1317.46,
+      "change_pct": -0.75,
+      "open": 1317.53,
+      "high": 1317.53,
+      "low": 1317.42,
+      "amplitude_pct": 0.01,
       "volume": null,
       "date": "2026-12-03"
     }
