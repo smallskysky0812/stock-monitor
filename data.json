@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07 05:15（台灣時間）",
+  "updated": "2026-12-07 06:09（台灣時間）",
   "data": [
     {
       "group": "亞洲市場",
@@ -148,12 +148,12 @@
       "group": "匯率",
       "name": "美元/台幣",
       "symbol": "TWD=X",
-      "price": 33.039,
-      "change_pct": 0.37,
+      "price": 33.03,
+      "change_pct": 0.34,
       "open": 33.039,
       "high": 33.039,
-      "low": 33.039,
-      "amplitude_pct": 0.0,
+      "low": 33.025,
+      "amplitude_pct": 0.04,
       "volume": null,
       "date": "2026-12-06"
     },
@@ -161,27 +161,27 @@
       "group": "匯率",
       "name": "美元/日圓",
       "symbol": "JPY=X",
-      "price": 160.935,
-      "change_pct": 0.22,
-      "open": 160.925,
-      "high": 161.149,
-      "low": 160.471,
-      "amplitude_pct": 0.42,
+      "price": 160.657,
+      "change_pct": -0.17,
+      "open": 160.666,
+      "high": 160.666,
+      "low": 160.638,
+      "amplitude_pct": 0.02,
       "volume": null,
-      "date": "2026-12-04"
+      "date": "2026-12-06"
     },
     {
       "group": "匯率",
       "name": "美元/韓元",
       "symbol": "KRW=X",
-      "price": 1318.08,
-      "change_pct": 0.13,
+      "price": 1317.3199,
+      "change_pct": 0.07,
       "open": 1322.7,
       "high": 1322.7,
-      "low": 1318.08,
-      "amplitude_pct": 0.35,
+      "low": 1317.3199,
+      "amplitude_pct": 0.41,
       "volume": null,
-      "date": "2026-12-06"
+      "date": "2026-12-07"
     }
   ],
   "failed": [],
