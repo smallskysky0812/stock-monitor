@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08 05:05（台灣時間）",
+  "updated": "2026-12-08 06:08（台灣時間）",
   "data": [
     {
       "group": "亞洲市場",
@@ -50,7 +50,7 @@
       "high": 7265.63,
       "low": 7200.67,
       "amplitude_pct": 0.89,
-      "volume": 3178050000,
+      "volume": 3197399000,
       "date": "2026-12-07"
     },
     {
@@ -63,7 +63,7 @@
       "high": 23971.64,
       "low": 23720.29,
       "amplitude_pct": 1.04,
-      "volume": 7587225000,
+      "volume": 8055563000,
       "date": "2026-12-07"
     },
     {
@@ -83,8 +83,8 @@
       "group": "美股與恐慌指數",
       "name": "VIX 恐慌指數",
       "symbol": "^VIX",
-      "price": 23.38,
-      "change_pct": 7.89,
+      "price": 23.26,
+      "change_pct": 7.34,
       "open": 22.24,
       "high": 24.71,
       "low": 21.33,
@@ -96,13 +96,13 @@
       "group": "半導體與科技個股",
       "name": "台積電 ADR (TSM)",
       "symbol": "TSM",
-      "price": 340.73,
-      "change_pct": -4.93,
+      "price": 340.8,
+      "change_pct": -4.91,
       "open": 342.97,
       "high": 346.22,
       "low": 337.67,
       "amplitude_pct": 2.39,
-      "volume": 15479805,
+      "volume": 20327377,
       "date": "2026-12-07"
     },
     {
@@ -111,11 +111,11 @@
       "symbol": "NVDA",
       "price": 130.87,
       "change_pct": -5.72,
-      "open": 129.6,
+      "open": 129.68,
       "high": 132.46,
       "low": 126.54,
       "amplitude_pct": 4.26,
-      "volume": 318651093,
+      "volume": 327375715,
       "date": "2026-12-07"
     },
     {
@@ -128,7 +128,7 @@
       "high": 682.12,
       "low": 653.88,
       "amplitude_pct": 3.88,
-      "volume": 29916161,
+      "volume": 30327433,
       "date": "2026-12-07"
     },
     {
@@ -141,15 +141,15 @@
       "high": 132.72,
       "low": 126.88,
       "amplitude_pct": 4.42,
-      "volume": 81460879,
+      "volume": 84110367,
       "date": "2026-12-07"
     },
     {
       "group": "匯率",
       "name": "美元/台幣",
       "symbol": "TWD=X",
-      "price": 32.954,
-      "change_pct": 0.11,
+      "price": 32.969,
+      "change_pct": 0.15,
       "open": 33.039,
       "high": 33.084,
       "low": 32.925,
@@ -161,8 +161,8 @@
       "group": "匯率",
       "name": "美元/日圓",
       "symbol": "JPY=X",
-      "price": 160.393,
-      "change_pct": -0.34,
+      "price": 160.351,
+      "change_pct": -0.36,
       "open": 160.666,
       "high": 160.985,
       "low": 160.209,
@@ -174,8 +174,8 @@
       "group": "匯率",
       "name": "美元/韓元",
       "symbol": "KRW=X",
-      "price": 1312.84,
-      "change_pct": -0.27,
+      "price": 1312.6899,
+      "change_pct": -0.28,
       "open": 1322.7,
       "high": 1322.7,
       "low": 1309.38,
