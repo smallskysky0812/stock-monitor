@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-08 11:46（台灣時間）",
+  "updated": "2026-12-08 12:51（台灣時間）",
   "data": [
     {
       "group": "亞洲市場",
       "name": "日經 225",
       "symbol": "^N225",
-      "price": 59513.35,
-      "change_pct": -0.18,
+      "price": 59734.45,
+      "change_pct": 0.19,
       "open": 59080.78,
-      "high": 59513.35,
+      "high": 59756.39,
       "low": 58608.7,
-      "amplitude_pct": 1.52,
+      "amplitude_pct": 1.92,
       "volume": null,
       "date": "2026-12-08"
     },
@@ -18,21 +18,21 @@
       "group": "亞洲市場",
       "name": "KOSPI",
       "symbol": "^KS11",
-      "price": 5246.23,
-      "change_pct": 0.43,
+      "price": 5268.63,
+      "change_pct": 0.86,
       "open": 5113.64,
       "high": 5291.74,
       "low": 5105.98,
       "amplitude_pct": 3.56,
-      "volume": 111105,
+      "volume": 140935,
       "date": "2026-12-08"
     },
     {
       "group": "亞洲市場",
       "name": "台灣加權指數",
       "symbol": "^TWII",
-      "price": 38883.4,
-      "change_pct": -0.01,
+      "price": 38877.95,
+      "change_pct": -0.02,
       "open": 38663.35,
       "high": 39253.95,
       "low": 38243.98,
@@ -148,7 +148,7 @@
       "group": "匯率",
       "name": "美元/台幣",
       "symbol": "TWD=X",
-      "price": 32.981,
+      "price": 32.98,
       "change_pct": -0.18,
       "open": 32.964,
       "high": 33.001,
@@ -161,12 +161,12 @@
       "group": "匯率",
       "name": "美元/日圓",
       "symbol": "JPY=X",
-      "price": 160.45,
-      "change_pct": -0.18,
+      "price": 160.544,
+      "change_pct": -0.12,
       "open": 160.322,
-      "high": 160.472,
+      "high": 160.547,
       "low": 160.142,
-      "amplitude_pct": 0.21,
+      "amplitude_pct": 0.25,
       "volume": null,
       "date": "2026-12-08"
     },
@@ -177,28 +177,28 @@
       "price": 1318.58,
       "change_pct": 0.2,
       "open": 1312.5601,
-      "high": 1319.16,
+      "high": 1319.4,
       "low": 1311.58,
-      "amplitude_pct": 0.58,
+      "amplitude_pct": 0.59,
       "volume": null,
       "date": "2026-12-08"
     }
   ],
   "failed": [],
   "ma": {
-    "price": 38883.4,
+    "price": 38877.95,
     "date": "2026-12-08",
     "lines": [
       {
         "name": "月線（20 日）",
-        "value": 40254.44,
-        "distance_pct": -3.41,
+        "value": 40254.17,
+        "distance_pct": -3.42,
         "status": "跌破均線，轉為上方壓力參考"
       },
       {
         "name": "年線（240 日）",
-        "value": 40022.02,
-        "distance_pct": -2.84,
+        "value": 40021.99,
+        "distance_pct": -2.86,
         "status": "跌破均線，轉為上方壓力參考"
       }
     ]
