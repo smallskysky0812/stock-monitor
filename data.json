@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09 05:29（台灣時間）",
+  "updated": "2026-12-09 06:30（台灣時間）",
   "data": [
     {
       "group": "亞洲市場",
@@ -63,7 +63,7 @@
       "high": 24086.85,
       "low": 23804.6,
       "amplitude_pct": 1.18,
-      "volume": 7640142000,
+      "volume": 7790789000,
       "date": "2026-12-08"
     },
     {
@@ -83,8 +83,8 @@
       "group": "美股與恐慌指數",
       "name": "VIX 恐慌指數",
       "symbol": "^VIX",
-      "price": 21.79,
-      "change_pct": -6.32,
+      "price": 21.83,
+      "change_pct": -6.15,
       "open": 22.39,
       "high": 23.66,
       "low": 21.4,
@@ -102,7 +102,7 @@
       "high": 347.65,
       "low": 337.42,
       "amplitude_pct": 3.0,
-      "volume": 12529286,
+      "volume": 13370053,
       "date": "2026-12-08"
     },
     {
@@ -115,7 +115,7 @@
       "high": 132.93,
       "low": 128.75,
       "amplitude_pct": 3.19,
-      "volume": 228954744,
+      "volume": 229869305,
       "date": "2026-12-08"
     },
     {
@@ -124,11 +124,11 @@
       "symbol": "MU",
       "price": 665.15,
       "change_pct": -1.91,
-      "open": 682.3,
+      "open": 682.49,
       "high": 688.56,
       "low": 658.35,
       "amplitude_pct": 4.45,
-      "volume": 24573340,
+      "volume": 24695853,
       "date": "2026-12-08"
     },
     {
@@ -137,19 +137,19 @@
       "symbol": "SPCX",
       "price": 135.12,
       "change_pct": 5.4,
-      "open": 128.46,
+      "open": 128.4,
       "high": 135.65,
       "low": 127.99,
       "amplitude_pct": 5.97,
-      "volume": 79096185,
+      "volume": 79673300,
       "date": "2026-12-08"
     },
     {
       "group": "匯率",
       "name": "美元/台幣",
       "symbol": "TWD=X",
-      "price": 32.953,
-      "change_pct": -0.26,
+      "price": 32.96,
+      "change_pct": -0.24,
       "open": 32.964,
       "high": 33.001,
       "low": 32.92,
@@ -161,8 +161,8 @@
       "group": "匯率",
       "name": "美元/日圓",
       "symbol": "JPY=X",
-      "price": 160.76,
-      "change_pct": 0.01,
+      "price": 160.648,
+      "change_pct": -0.06,
       "open": 160.322,
       "high": 160.852,
       "low": 160.142,
@@ -174,8 +174,8 @@
       "group": "匯率",
       "name": "美元/韓元",
       "symbol": "KRW=X",
-      "price": 1318.8101,
-      "change_pct": 0.22,
+      "price": 1318.13,
+      "change_pct": 0.17,
       "open": 1312.5601,
       "high": 1324.47,
       "low": 1311.58,
