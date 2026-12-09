@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09 18:27（台灣時間）",
+  "updated": "2026-12-09 20:07（台灣時間）",
   "data": [
     {
       "group": "亞洲市場",
@@ -24,7 +24,7 @@
       "high": 5309.76,
       "low": 5227.81,
       "amplitude_pct": 1.54,
-      "volume": 192509,
+      "volume": 202342,
       "date": "2026-12-09"
     },
     {
@@ -83,8 +83,8 @@
       "group": "美股與恐慌指數",
       "name": "VIX 恐慌指數",
       "symbol": "^VIX",
-      "price": 23.05,
-      "change_pct": 5.59,
+      "price": 22.72,
+      "change_pct": 4.08,
       "open": 22.71,
       "high": 23.1,
       "low": 22.55,
@@ -148,8 +148,8 @@
       "group": "匯率",
       "name": "美元/台幣",
       "symbol": "TWD=X",
-      "price": 33.018,
-      "change_pct": 0.16,
+      "price": 33.021,
+      "change_pct": 0.17,
       "open": 32.96,
       "high": 33.049,
       "low": 32.945,
@@ -161,8 +161,8 @@
       "group": "匯率",
       "name": "美元/日圓",
       "symbol": "JPY=X",
-      "price": 161.277,
-      "change_pct": 0.59,
+      "price": 161.246,
+      "change_pct": 0.57,
       "open": 160.693,
       "high": 161.33,
       "low": 160.69,
@@ -174,7 +174,7 @@
       "group": "匯率",
       "name": "美元/韓元",
       "symbol": "KRW=X",
-      "price": 1320.8101,
+      "price": 1320.72,
       "change_pct": 0.69,
       "open": 1318.1,
       "high": 1325.48,
