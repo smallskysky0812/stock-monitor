@@ -1,31 +1,31 @@
 {
-  "updated": "2026-12-10 07:16（台灣時間）",
+  "updated": "2026-12-10 08:28（台灣時間）",
   "data": [
     {
       "group": "亞洲市場",
       "name": "日經 225",
       "symbol": "^N225",
-      "price": 60012.33,
-      "change_pct": 0.65,
-      "open": 59080.78,
-      "high": 60012.33,
-      "low": 58608.7,
-      "amplitude_pct": 2.35,
-      "volume": 177700000,
-      "date": "2026-12-08"
+      "price": 60359.04,
+      "change_pct": 0.58,
+      "open": 59722.32,
+      "high": 60379.62,
+      "low": 59720.06,
+      "amplitude_pct": 1.1,
+      "volume": null,
+      "date": "2026-12-10"
     },
     {
       "group": "亞洲市場",
       "name": "KOSPI",
       "symbol": "^KS11",
-      "price": 5328.41,
+      "price": 5435.13,
       "change_pct": 2.0,
-      "open": 5113.64,
-      "high": 5328.41,
-      "low": 5105.98,
-      "amplitude_pct": 4.26,
-      "volume": 213700,
-      "date": "2026-12-08"
+      "open": 5424.23,
+      "high": 5442.83,
+      "low": 5404.34,
+      "amplitude_pct": 0.72,
+      "volume": 20330,
+      "date": "2026-12-10"
     },
     {
       "group": "亞洲市場",
@@ -149,39 +149,39 @@
       "name": "美元/台幣",
       "symbol": "TWD=X",
       "price": 32.998,
-      "change_pct": 0.1,
+      "change_pct": 0.11,
       "open": 32.998,
-      "high": 33.02,
-      "low": 32.998,
-      "amplitude_pct": 0.07,
+      "high": 33.023,
+      "low": 32.981,
+      "amplitude_pct": 0.13,
       "volume": null,
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "group": "匯率",
       "name": "美元/日圓",
       "symbol": "JPY=X",
-      "price": 161.086,
-      "change_pct": 0.47,
+      "price": 161.128,
+      "change_pct": 0.25,
       "open": 161.011,
-      "high": 161.098,
+      "high": 161.136,
       "low": 160.988,
-      "amplitude_pct": 0.07,
+      "amplitude_pct": 0.09,
       "volume": null,
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "group": "匯率",
       "name": "美元/韓元",
       "symbol": "KRW=X",
-      "price": 1317.67,
-      "change_pct": 0.45,
+      "price": 1317.71,
+      "change_pct": 0.03,
       "open": 1317.7,
-      "high": 1317.99,
-      "low": 1317.55,
-      "amplitude_pct": 0.03,
+      "high": 1318.88,
+      "low": 1317.0699,
+      "amplitude_pct": 0.14,
       "volume": null,
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     }
   ],
   "failed": [],
