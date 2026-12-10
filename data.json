@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-10 12:13（台灣時間）",
+  "updated": "2026-12-10 14:03（台灣時間）",
   "data": [
     {
       "group": "亞洲市場",
       "name": "日經 225",
       "symbol": "^N225",
-      "price": 59861.59,
-      "change_pct": 0.85,
+      "price": 59827.8,
+      "change_pct": 0.8,
       "open": 59722.32,
       "high": 60446.61,
       "low": 59214.55,
@@ -18,21 +18,21 @@
       "group": "亞洲市場",
       "name": "KOSPI",
       "symbol": "^KS11",
-      "price": 5379.58,
-      "change_pct": 2.26,
+      "price": 5357.27,
+      "change_pct": 1.83,
       "open": 5424.23,
       "high": 5445.97,
       "low": 5292.49,
       "amplitude_pct": 2.92,
-      "volume": 129162,
+      "volume": 173102,
       "date": "2026-12-10"
     },
     {
       "group": "亞洲市場",
       "name": "台灣加權指數",
       "symbol": "^TWII",
-      "price": 39041.72,
-      "change_pct": 1.06,
+      "price": 38880.12,
+      "change_pct": 0.64,
       "open": 39108.59,
       "high": 39600.83,
       "low": 38738.29,
@@ -50,7 +50,7 @@
       "high": 7287.51,
       "low": 7157.31,
       "amplitude_pct": 1.79,
-      "volume": 3087131000,
+      "volume": 5412050000,
       "date": "2026-12-09"
     },
     {
@@ -63,7 +63,7 @@
       "high": 24159.43,
       "low": 23674.98,
       "amplitude_pct": 2.02,
-      "volume": 7913897000,
+      "volume": 9044900000,
       "date": "2026-12-09"
     },
     {
@@ -148,8 +148,8 @@
       "group": "匯率",
       "name": "美元/台幣",
       "symbol": "TWD=X",
-      "price": 33.043,
-      "change_pct": 0.25,
+      "price": 33.039,
+      "change_pct": 0.24,
       "open": 32.998,
       "high": 33.055,
       "low": 32.97,
@@ -161,8 +161,8 @@
       "group": "匯率",
       "name": "美元/日圓",
       "symbol": "JPY=X",
-      "price": 161.096,
-      "change_pct": 0.23,
+      "price": 160.949,
+      "change_pct": 0.13,
       "open": 161.011,
       "high": 161.173,
       "low": 160.73,
@@ -174,8 +174,8 @@
       "group": "匯率",
       "name": "美元/韓元",
       "symbol": "KRW=X",
-      "price": 1318.76,
-      "change_pct": 0.11,
+      "price": 1320.5601,
+      "change_pct": 0.25,
       "open": 1317.7,
       "high": 1321.88,
       "low": 1315.58,
@@ -186,19 +186,19 @@
   ],
   "failed": [],
   "ma": {
-    "price": 39041.87,
+    "price": 38880.12,
     "date": "2026-12-10",
     "lines": [
       {
         "name": "月線（20 日）",
-        "value": 39775.42,
-        "distance_pct": -1.84,
+        "value": 39767.33,
+        "distance_pct": -2.23,
         "status": "跌破均線，轉為上方壓力參考"
       },
       {
         "name": "年線（240 日）",
-        "value": 40110.95,
-        "distance_pct": -2.67,
+        "value": 40110.27,
+        "distance_pct": -3.07,
         "status": "跌破均線，轉為上方壓力參考"
       }
     ]
