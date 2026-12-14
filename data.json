@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-14 11:11（台灣時間）",
+  "updated": "2026-12-14 13:04（台灣時間）",
   "data": [
     {
       "group": "亞洲市場",
       "name": "日經 225",
       "symbol": "^N225",
-      "price": 58771.65,
-      "change_pct": 2.1,
+      "price": 58594.51,
+      "change_pct": 1.79,
       "open": 58118.9,
       "high": 59053.59,
       "low": 58075.44,
@@ -18,21 +18,21 @@
       "group": "亞洲市場",
       "name": "KOSPI",
       "symbol": "^KS11",
-      "price": 5166.53,
-      "change_pct": 2.02,
+      "price": 5142.99,
+      "change_pct": 1.55,
       "open": 5163.16,
       "high": 5192.72,
       "low": 5120.71,
       "amplitude_pct": 1.42,
-      "volume": 92640,
+      "volume": 124823,
       "date": "2026-12-14"
     },
     {
       "group": "亞洲市場",
       "name": "台灣加權指數",
       "symbol": "^TWII",
-      "price": 37234.97,
-      "change_pct": 1.14,
+      "price": 36979.03,
+      "change_pct": 0.45,
       "open": 37321.96,
       "high": 37811.58,
       "low": 36922.06,
@@ -151,7 +151,7 @@
       "price": 33.077,
       "change_pct": 0.12,
       "open": 33.062,
-      "high": 33.135,
+      "high": 33.136,
       "low": 33.021,
       "amplitude_pct": 0.35,
       "volume": null,
@@ -161,8 +161,8 @@
       "group": "匯率",
       "name": "美元/日圓",
       "symbol": "JPY=X",
-      "price": 161.385,
-      "change_pct": -0.11,
+      "price": 161.41,
+      "change_pct": -0.09,
       "open": 161.325,
       "high": 161.503,
       "low": 161.314,
@@ -174,8 +174,8 @@
       "group": "匯率",
       "name": "美元/韓元",
       "symbol": "KRW=X",
-      "price": 1320.46,
-      "change_pct": -0.41,
+      "price": 1322.1801,
+      "change_pct": -0.28,
       "open": 1323.7,
       "high": 1326.66,
       "low": 1318.08,
@@ -186,19 +186,19 @@
   ],
   "failed": [],
   "ma": {
-    "price": 37234.97,
+    "price": 36979.03,
     "date": "2026-12-14",
     "lines": [
       {
         "name": "月線（20 日）",
-        "value": 39234.04,
-        "distance_pct": -5.1,
+        "value": 39221.24,
+        "distance_pct": -5.72,
         "status": "跌破均線，轉為上方壓力參考"
       },
       {
         "name": "年線（240 日）",
-        "value": 40185.21,
-        "distance_pct": -7.34,
+        "value": 40184.14,
+        "distance_pct": -7.98,
         "status": "跌破均線，轉為上方壓力參考"
       }
     ]
