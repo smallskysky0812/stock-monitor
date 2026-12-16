@@ -1,31 +1,31 @@
 {
-  "updated": "2026-12-16 07:39（台灣時間）",
+  "updated": "2026-12-16 08:42（台灣時間）",
   "data": [
     {
       "group": "亞洲市場",
       "name": "日經 225",
       "symbol": "^N225",
-      "price": 58683.56,
-      "change_pct": 1.94,
-      "open": 58118.9,
-      "high": 59053.59,
-      "low": 58075.44,
-      "amplitude_pct": 1.7,
-      "volume": 163000000,
-      "date": "2026-12-14"
+      "price": 57052.0,
+      "change_pct": -2.78,
+      "open": 57486.67,
+      "high": 57486.67,
+      "low": 56803.63,
+      "amplitude_pct": 1.16,
+      "volume": null,
+      "date": "2026-12-16"
     },
     {
       "group": "亞洲市場",
       "name": "KOSPI",
       "symbol": "^KS11",
-      "price": 5131.24,
-      "change_pct": 1.32,
-      "open": 5163.16,
-      "high": 5192.72,
-      "low": 5115.62,
-      "amplitude_pct": 1.52,
-      "volume": 185600,
-      "date": "2026-12-14"
+      "price": 4896.49,
+      "change_pct": -4.57,
+      "open": 4883.31,
+      "high": 4896.49,
+      "low": 4862.12,
+      "amplitude_pct": 0.67,
+      "volume": 31226,
+      "date": "2026-12-16"
     },
     {
       "group": "亞洲市場",
@@ -148,40 +148,40 @@
       "group": "匯率",
       "name": "美元/台幣",
       "symbol": "TWD=X",
-      "price": 33.103,
+      "price": 33.114,
       "change_pct": 0.18,
       "open": 33.103,
-      "high": 33.103,
+      "high": 33.133,
       "low": 33.103,
-      "amplitude_pct": 0.0,
+      "amplitude_pct": 0.09,
       "volume": null,
-      "date": "2026-12-15"
+      "date": "2026-12-16"
     },
     {
       "group": "匯率",
       "name": "美元/日圓",
       "symbol": "JPY=X",
-      "price": 161.786,
-      "change_pct": 0.23,
+      "price": 161.836,
+      "change_pct": 0.05,
       "open": 161.763,
-      "high": 161.809,
+      "high": 161.854,
       "low": 161.714,
-      "amplitude_pct": 0.06,
+      "amplitude_pct": 0.09,
       "volume": null,
-      "date": "2026-12-15"
+      "date": "2026-12-16"
     },
     {
       "group": "匯率",
       "name": "美元/韓元",
       "symbol": "KRW=X",
-      "price": 1339.77,
-      "change_pct": 1.24,
+      "price": 1350.92,
+      "change_pct": 2.09,
       "open": 1340.02,
-      "high": 1340.05,
+      "high": 1354.28,
       "low": 1339.04,
-      "amplitude_pct": 0.08,
+      "amplitude_pct": 1.15,
       "volume": null,
-      "date": "2026-12-15"
+      "date": "2026-12-16"
     }
   ],
   "failed": [],
