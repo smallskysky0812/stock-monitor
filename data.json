@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17 11:03（台灣時間）",
+  "updated": "2026-12-17 11:44（台灣時間）",
   "data": [
     {
       "group": "亞洲市場",
@@ -18,21 +18,21 @@
       "group": "亞洲市場",
       "name": "KOSPI",
       "symbol": "^KS11",
-      "price": 5148.1,
-      "change_pct": 2.15,
+      "price": 5119.79,
+      "change_pct": 1.59,
       "open": 5192.3,
       "high": 5192.3,
       "low": 5103.24,
       "amplitude_pct": 1.77,
-      "volume": 105512,
+      "volume": 116256,
       "date": "2026-12-17"
     },
     {
       "group": "亞洲市場",
       "name": "台灣加權指數",
       "symbol": "^TWII",
-      "price": 38162.69,
-      "change_pct": 3.52,
+      "price": 38107.35,
+      "change_pct": 3.37,
       "open": 37487.85,
       "high": 38299.75,
       "low": 37487.85,
@@ -148,12 +148,12 @@
       "group": "匯率",
       "name": "美元/台幣",
       "symbol": "TWD=X",
-      "price": 33.062,
-      "change_pct": -0.13,
+      "price": 33.072,
+      "change_pct": -0.1,
       "open": 33.062,
-      "high": 33.118,
-      "low": 33.048,
-      "amplitude_pct": 0.21,
+      "high": 33.138,
+      "low": 33.036,
+      "amplitude_pct": 0.31,
       "volume": null,
       "date": "2026-12-17"
     },
@@ -161,8 +161,8 @@
       "group": "匯率",
       "name": "美元/日圓",
       "symbol": "JPY=X",
-      "price": 162.117,
-      "change_pct": 0.2,
+      "price": 162.148,
+      "change_pct": 0.22,
       "open": 162.146,
       "high": 162.25,
       "low": 161.998,
@@ -186,19 +186,19 @@
   ],
   "failed": [],
   "ma": {
-    "price": 38162.69,
+    "price": 38109.58,
     "date": "2026-12-17",
     "lines": [
       {
         "name": "月線（20 日）",
-        "value": 38844.57,
-        "distance_pct": -1.76,
+        "value": 38841.91,
+        "distance_pct": -1.89,
         "status": "跌破均線，轉為上方壓力參考"
       },
       {
         "name": "年線（240 日）",
-        "value": 40303.51,
-        "distance_pct": -5.31,
+        "value": 40303.29,
+        "distance_pct": -5.44,
         "status": "跌破均線，轉為上方壓力參考"
       }
     ]
