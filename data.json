@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-18 12:57（台灣時間）",
+  "updated": "2026-12-18 13:31（台灣時間）",
   "data": [
     {
       "group": "亞洲市場",
       "name": "日經 225",
       "symbol": "^N225",
-      "price": 60474.76,
-      "change_pct": 1.19,
+      "price": 60577.89,
+      "change_pct": 1.36,
       "open": 60168.13,
       "high": 60915.44,
       "low": 60168.13,
@@ -18,21 +18,21 @@
       "group": "亞洲市場",
       "name": "KOSPI",
       "symbol": "^KS11",
-      "price": 5163.16,
-      "change_pct": 0.18,
+      "price": 5155.1,
+      "change_pct": 0.03,
       "open": 5145.57,
       "high": 5236.44,
       "low": 5125.33,
       "amplitude_pct": 2.16,
-      "volume": 139347,
+      "volume": 148991,
       "date": "2026-12-18"
     },
     {
       "group": "亞洲市場",
       "name": "台灣加權指數",
       "symbol": "^TWII",
-      "price": 38427.12,
-      "change_pct": 0.42,
+      "price": 38397.82,
+      "change_pct": 0.34,
       "open": 39030.44,
       "high": 39409.04,
       "low": 38131.29,
@@ -50,7 +50,7 @@
       "high": 7198.5,
       "low": 7055.47,
       "amplitude_pct": 2.05,
-      "volume": 3752076000,
+      "volume": 5906370000,
       "date": "2026-12-17"
     },
     {
@@ -63,7 +63,7 @@
       "high": 24424.71,
       "low": 23860.51,
       "amplitude_pct": 2.41,
-      "volume": 8404252000,
+      "volume": 9652440000,
       "date": "2026-12-17"
     },
     {
@@ -85,10 +85,10 @@
       "symbol": "^VIX",
       "price": 20.38,
       "change_pct": -14.26,
-      "open": 22.76,
-      "high": 22.76,
-      "low": 20.05,
-      "amplitude_pct": 11.4,
+      "open": 0.0,
+      "high": 0.0,
+      "low": 0.0,
+      "amplitude_pct": 0.0,
       "volume": null,
       "date": "2026-12-17"
     },
@@ -148,12 +148,12 @@
       "group": "匯率",
       "name": "美元/台幣",
       "symbol": "TWD=X",
-      "price": 33.133,
-      "change_pct": 0.2,
+      "price": 33.151,
+      "change_pct": 0.25,
       "open": 33.105,
-      "high": 33.151,
+      "high": 33.164,
       "low": 33.037,
-      "amplitude_pct": 0.34,
+      "amplitude_pct": 0.38,
       "volume": null,
       "date": "2026-12-18"
     },
@@ -161,12 +161,12 @@
       "group": "匯率",
       "name": "美元/日圓",
       "symbol": "JPY=X",
-      "price": 161.02,
-      "change_pct": -0.69,
+      "price": 160.925,
+      "change_pct": -0.75,
       "open": 161.478,
       "high": 161.64,
-      "low": 160.909,
-      "amplitude_pct": 0.45,
+      "low": 160.837,
+      "amplitude_pct": 0.5,
       "volume": null,
       "date": "2026-12-18"
     },
@@ -174,8 +174,8 @@
       "group": "匯率",
       "name": "美元/韓元",
       "symbol": "KRW=X",
-      "price": 1343.38,
-      "change_pct": -0.73,
+      "price": 1342.98,
+      "change_pct": -0.76,
       "open": 1339.85,
       "high": 1345.9,
       "low": 1335.27,
@@ -186,19 +186,19 @@
   ],
   "failed": [],
   "ma": {
-    "price": 38465.78,
+    "price": 38397.82,
     "date": "2026-12-18",
     "lines": [
       {
         "name": "月線（20 日）",
-        "value": 38971.42,
-        "distance_pct": -1.3,
+        "value": 38968.02,
+        "distance_pct": -1.46,
         "status": "跌破均線，轉為上方壓力參考"
       },
       {
         "name": "年線（240 日）",
-        "value": 40348.82,
-        "distance_pct": -4.67,
+        "value": 40348.54,
+        "distance_pct": -4.83,
         "status": "跌破均線，轉為上方壓力參考"
       }
     ]
