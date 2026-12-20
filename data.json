@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 05:25（台灣時間）",
+  "updated": "2026-12-21 06:11（台灣時間）",
   "data": [
     {
       "group": "亞洲市場",
@@ -161,14 +161,14 @@
       "group": "匯率",
       "name": "美元/日圓",
       "symbol": "JPY=X",
-      "price": 161.496,
-      "change_pct": -0.4,
-      "open": 161.473,
-      "high": 161.766,
-      "low": 160.782,
-      "amplitude_pct": 0.61,
+      "price": 161.672,
+      "change_pct": 0.11,
+      "open": 161.697,
+      "high": 161.723,
+      "low": 161.476,
+      "amplitude_pct": 0.15,
       "volume": null,
-      "date": "2026-12-18"
+      "date": "2026-12-20"
     },
     {
       "group": "匯率",
