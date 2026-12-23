@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 07:35（台灣時間）",
+  "updated": "2026-12-23 08:10（台灣時間）",
   "data": [
     {
       "group": "亞洲市場",
@@ -44,14 +44,14 @@
       "group": "美股與恐慌指數",
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "price": 7318.07,
-      "change_pct": -0.42,
-      "open": 7313.68,
-      "high": 7322.54,
-      "low": 7277.36,
-      "amplitude_pct": 0.61,
-      "volume": 2678926000,
-      "date": "2026-12-22"
+      "price": 7349.16,
+      "change_pct": 0.66,
+      "open": 7345.25,
+      "high": 7366.67,
+      "low": 7316.62,
+      "amplitude_pct": 0.69,
+      "volume": 5255780000,
+      "date": "2026-12-21"
     },
     {
       "group": "美股與恐慌指數",
@@ -83,14 +83,14 @@
       "group": "美股與恐慌指數",
       "name": "VIX 恐慌指數",
       "symbol": "^VIX",
-      "price": 17.35,
-      "change_pct": 2.06,
-      "open": 17.5,
-      "high": 18.22,
-      "low": 17.08,
-      "amplitude_pct": 6.71,
+      "price": 17.0,
+      "change_pct": -2.24,
+      "open": 17.74,
+      "high": 17.94,
+      "low": 16.85,
+      "amplitude_pct": 6.27,
       "volume": null,
-      "date": "2026-12-22"
+      "date": "2026-12-21"
     },
     {
       "group": "半導體與科技個股",
@@ -148,40 +148,40 @@
       "group": "匯率",
       "name": "美元/台幣",
       "symbol": "TWD=X",
-      "price": 33.083,
-      "change_pct": -0.06,
+      "price": 33.078,
+      "change_pct": 0.19,
       "open": 33.085,
       "high": 33.102,
-      "low": 33.083,
-      "amplitude_pct": 0.06,
+      "low": 33.073,
+      "amplitude_pct": 0.09,
       "volume": null,
-      "date": "2026-12-22"
+      "date": "2026-12-23"
     },
     {
       "group": "匯率",
       "name": "美元/日圓",
       "symbol": "JPY=X",
-      "price": 161.642,
-      "change_pct": -0.03,
+      "price": 161.563,
+      "change_pct": -0.08,
       "open": 161.591,
       "high": 161.655,
-      "low": 161.577,
-      "amplitude_pct": 0.05,
+      "low": 161.545,
+      "amplitude_pct": 0.07,
       "volume": null,
-      "date": "2026-12-22"
+      "date": "2026-12-23"
     },
     {
       "group": "匯率",
       "name": "美元/韓元",
       "symbol": "KRW=X",
-      "price": 1336.73,
-      "change_pct": -0.42,
+      "price": 1338.48,
+      "change_pct": 0.52,
       "open": 1336.6,
-      "high": 1337.76,
-      "low": 1336.59,
-      "amplitude_pct": 0.09,
+      "high": 1338.6801,
+      "low": 1335.9301,
+      "amplitude_pct": 0.21,
       "volume": null,
-      "date": "2026-12-22"
+      "date": "2026-12-23"
     }
   ],
   "failed": [],
