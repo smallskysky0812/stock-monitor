@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 20:19（台灣時間）",
+  "updated": "2026-12-25 21:15（台灣時間）",
   "data": [
     {
       "group": "亞洲市場",
@@ -174,12 +174,12 @@
       "group": "匯率",
       "name": "美元/韓元",
       "symbol": "KRW=X",
-      "price": 1334.0601,
-      "change_pct": -0.16,
+      "price": 1342.14,
+      "change_pct": 0.44,
       "open": 1332.98,
-      "high": 1338.22,
+      "high": 1342.14,
       "low": 1332.45,
-      "amplitude_pct": 0.43,
+      "amplitude_pct": 0.73,
       "volume": null,
       "date": "2026-12-25"
     }
