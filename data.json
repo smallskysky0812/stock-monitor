@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-25 22:40（台灣時間）",
+  "updated": "2026-12-25 23:23（台灣時間）",
   "data": [
     {
       "group": "亞洲市場",
       "name": "日經 225",
       "symbol": "^N225",
-      "price": 60245.04,
-      "change_pct": -0.61,
-      "open": 60493.36,
-      "high": 60722.85,
-      "low": 60153.62,
-      "amplitude_pct": 0.94,
-      "volume": null,
-      "date": "2026-12-25"
+      "price": 60615.39,
+      "change_pct": 0.7,
+      "open": 60687.25,
+      "high": 61036.02,
+      "low": 60390.58,
+      "amplitude_pct": 1.07,
+      "volume": 123400000,
+      "date": "2026-12-24"
     },
     {
       "group": "亞洲市場",
