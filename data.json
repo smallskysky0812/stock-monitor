@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-28 11:39（台灣時間）",
+  "updated": "2026-12-28 12:50（台灣時間）",
   "data": [
     {
       "group": "亞洲市場",
       "name": "日經 225",
       "symbol": "^N225",
-      "price": 60009.59,
-      "change_pct": -0.39,
+      "price": 60045.59,
+      "change_pct": -0.33,
       "open": 60102.01,
       "high": 60344.83,
       "low": 59833.46,
@@ -18,21 +18,21 @@
       "group": "亞洲市場",
       "name": "KOSPI",
       "symbol": "^KS11",
-      "price": 5190.45,
-      "change_pct": -1.07,
+      "price": 5170.13,
+      "change_pct": -1.45,
       "open": 5173.2,
       "high": 5234.55,
       "low": 5159.74,
       "amplitude_pct": 1.43,
-      "volume": 96045,
+      "volume": 113947,
       "date": "2026-12-28"
     },
     {
       "group": "亞洲市場",
       "name": "台灣加權指數",
       "symbol": "^TWII",
-      "price": 37939.67,
-      "change_pct": -0.26,
+      "price": 37981.83,
+      "change_pct": -0.15,
       "open": 37965.71,
       "high": 38220.84,
       "low": 37208.29,
@@ -161,8 +161,8 @@
       "group": "匯率",
       "name": "美元/日圓",
       "symbol": "JPY=X",
-      "price": 162.14,
-      "change_pct": 0.2,
+      "price": 162.222,
+      "change_pct": 0.26,
       "open": 161.843,
       "high": 162.289,
       "low": 161.797,
@@ -174,8 +174,8 @@
       "group": "匯率",
       "name": "美元/韓元",
       "symbol": "KRW=X",
-      "price": 1335.9,
-      "change_pct": -0.03,
+      "price": 1336.3,
+      "change_pct": 0.0,
       "open": 1332.78,
       "high": 1338.8,
       "low": 1332.45,
@@ -186,19 +186,19 @@
   ],
   "failed": [],
   "ma": {
-    "price": 37939.67,
+    "price": 37992.14,
     "date": "2026-12-28",
     "lines": [
       {
         "name": "月線（20 日）",
-        "value": 38862.47,
-        "distance_pct": -2.37,
+        "value": 38865.09,
+        "distance_pct": -2.25,
         "status": "跌破均線，轉為上方壓力參考"
       },
       {
         "name": "年線（240 日）",
-        "value": 40553.87,
-        "distance_pct": -6.45,
+        "value": 40554.09,
+        "distance_pct": -6.32,
         "status": "跌破均線，轉為上方壓力參考"
       }
     ]
