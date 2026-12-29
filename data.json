@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29 16:10（台灣時間）",
+  "updated": "2026-12-29 17:08（台灣時間）",
   "data": [
     {
       "group": "亞洲市場",
@@ -83,14 +83,14 @@
       "group": "美股與恐慌指數",
       "name": "VIX 恐慌指數",
       "symbol": "^VIX",
-      "price": 15.43,
-      "change_pct": 4.12,
-      "open": 17.14,
-      "high": 17.29,
-      "low": 15.42,
-      "amplitude_pct": 12.62,
+      "price": 15.65,
+      "change_pct": 1.43,
+      "open": 15.55,
+      "high": 15.66,
+      "low": 15.5,
+      "amplitude_pct": 1.04,
       "volume": null,
-      "date": "2026-12-28"
+      "date": "2026-12-29"
     },
     {
       "group": "半導體與科技個股",
@@ -148,12 +148,12 @@
       "group": "匯率",
       "name": "美元/台幣",
       "symbol": "TWD=X",
-      "price": 33.018,
-      "change_pct": 0.1,
+      "price": 33.003,
+      "change_pct": 0.05,
       "open": 33.061,
       "high": 33.111,
-      "low": 33.01,
-      "amplitude_pct": 0.31,
+      "low": 32.999,
+      "amplitude_pct": 0.34,
       "volume": null,
       "date": "2026-12-29"
     },
@@ -161,8 +161,8 @@
       "group": "匯率",
       "name": "美元/日圓",
       "symbol": "JPY=X",
-      "price": 162.644,
-      "change_pct": 0.46,
+      "price": 162.627,
+      "change_pct": 0.44,
       "open": 162.657,
       "high": 162.857,
       "low": 162.545,
@@ -174,12 +174,12 @@
       "group": "匯率",
       "name": "美元/韓元",
       "symbol": "KRW=X",
-      "price": 1328.58,
-      "change_pct": -0.35,
+      "price": 1329.46,
+      "change_pct": -0.28,
       "open": 1338.22,
       "high": 1338.8101,
-      "low": 1328.08,
-      "amplitude_pct": 0.8,
+      "low": 1327.88,
+      "amplitude_pct": 0.82,
       "volume": null,
       "date": "2026-12-29"
     }
