@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01 11:31（台灣時間）",
+  "updated": "2027-01-01 15:25（台灣時間）",
   "data": [
     {
       "group": "亞洲市場",
@@ -50,7 +50,7 @@
       "high": 7322.6,
       "low": 7217.92,
       "amplitude_pct": 1.43,
-      "volume": 2139651000,
+      "volume": 4319710000,
       "date": "2026-12-31"
     },
     {
@@ -63,7 +63,7 @@
       "high": 24704.32,
       "low": 24283.2,
       "amplitude_pct": 1.7,
-      "volume": 5893253000,
+      "volume": 6931840000,
       "date": "2026-12-31"
     },
     {
@@ -161,12 +161,12 @@
       "group": "匯率",
       "name": "美元/日圓",
       "symbol": "JPY=X",
-      "price": 162.864,
-      "change_pct": 0.27,
+      "price": 162.55,
+      "change_pct": 0.08,
       "open": 162.864,
       "high": 162.864,
-      "low": 162.864,
-      "amplitude_pct": 0.0,
+      "low": 162.55,
+      "amplitude_pct": 0.19,
       "volume": null,
       "date": "2027-01-01"
     },
@@ -174,12 +174,12 @@
       "group": "匯率",
       "name": "美元/韓元",
       "symbol": "KRW=X",
-      "price": 1331.4,
-      "change_pct": -0.17,
+      "price": 1326.8,
+      "change_pct": -0.51,
       "open": 1330.3101,
       "high": 1331.4,
-      "low": 1330.29,
-      "amplitude_pct": 0.08,
+      "low": 1326.8,
+      "amplitude_pct": 0.34,
       "volume": null,
       "date": "2027-01-01"
     }
